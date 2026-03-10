@@ -1,0 +1,17 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfvars files, which are likely to contain sensitive data, such as password, private keys, and other secrets
+*.tfvars    
+*.tfvars.json
+
+# Override files are usually used to override resources defined in the main .tf files. They are often used for local development and testing,
+# and may contain sensitive data or configurations that should not be committed to version control.
+override.tf
+override.tf.json
+
+# CLI configuration files containing credentials and other sensitive information
+.terraformrc
+terraform.rc
+
+
